@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ẩm Thực Việt Nam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🍜 Ẩm Thực Việt Nam</div>
+
+        <nav>
+            <a href="dang-nhap.html">Đăng nhập</a>
+            <a href="index.html">Trang chủ</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+            <a href="mien-bac.html">Miền Bắc</a>
+            <a href="mien-trung.html">Miền Trung</a>
+            <a href="mien-nam.html">Miền Nam</a>
+            <a href="quan-ly.html">Quản lý món ăn</a>
+    
+        </nav>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner">
+        <div class="banner-content">
+            <h1>Khám Phá Ẩm Thực Việt Nam</h1>
+            <p>Hương vị truyền thống Tinh hoa ba miền</p>
+            <a href="gioi-thieu.html" class="btn">Khám phá ngay</a>
+        </div>
+    </section>
+
+    <!-- GIỚI THIỆU -->
+    <section class="intro">
+        <h2>Chào Mừng Đến Với Ẩm Thực Việt Nam</h2>
+        <p>
+            Việt Nam là đất nước có nền ẩm thực phong phú,
+            đa dạng với nhiều món ăn đặc sản mang nét đặc trưng
+            riêng của từng vùng miền.
+        </p>
+    </section>
+
+    <!-- BA MIỀN -->
+    <section class="regions">
+        <h2>Khám Phá Ẩm Thực Ba Miền</h2>
+
+        <div class="region-container">
+
+            <div class="region-card">
+                <img src="images/pho-bo.jpg" alt="Phở miền Bắc">
+                <h3>Ẩm Thực Miền Bắc</h3>
+                <p>Thanh đạm, tinh tế và hài hòa.</p>
+                <a href="mien-bac.html">Tìm hiểu thêm</a>
+            </div>
+
+            <div class="region-card">
+                <img src="images/bun-bo-hue.jpg" alt="Bún bò Huế">
+                <h3>Ẩm Thực Miền Trung</h3>
+                <p>Đậm đà, cay nồng và đặc sắc.</p>
+                <a href="mien-trung.html">Tìm hiểu thêm</a>
+            </div>
+
+            <div class="region-card">
+                <img src="images/com-tam.jpg" alt="Cơm tấm miền Nam">
+                <h3>Ẩm Thực Miền Nam</h3>
+                <p>Phong phú, dân dã và ngọt dịu.</p>
+                <a href="mien-nam.html">Tìm hiểu thêm</a>
+            </div>
+
+        </div>
+    </section>
+
+      <!--TÌM KIẾM-->
+<section class="search-section">
+    <h2>Tìm kiếm món ăn</h2>
+
+    <input type="text" id="search-input"
+        placeholder="Nhập tên món ăn...">
+
+    <select id="region-filter">
+        <option value="">Tất cả vùng miền</option>
+        <option value="Miền Bắc">Miền Bắc</option>
+        <option value="Miền Trung">Miền Trung</option>
+        <option value="Miền Nam">Miền Nam</option>
+    </select>
+
+    <button onclick="searchFood()">Tìm kiếm</button>
+
+    <div id="search-results"></div>
+</section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Ẩm Thực Việt Nam | Khám phá hương vị ba miền</p>
+    </footer>
+<script src="js/search.js"></script>
+
+<script>
+const currentUser = sessionStorage.getItem("currentUser");
+
+if (currentUser) {
+    const nav = document.querySelector("nav");
+
+    const userText = document.createElement("span");
+    userText.textContent = "Xin chào, " + currentUser;
+
+    const logoutLink = document.createElement("a");
+    logoutLink.href = "#";
+    logoutLink.textContent = "Đăng xuất";
+
+    logoutLink.onclick = function(event) {
+        event.preventDefault();
+        sessionStorage.removeItem("currentUser");
+        window.location.href = "index.html";
+    };
+
+    nav.append(userText, logoutLink);
+}
+</script>
+
+</body>
+</html>

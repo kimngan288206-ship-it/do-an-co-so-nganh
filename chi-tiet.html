@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Đặc Sản - Ẩm Thực Việt Nam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍜 Ẩm Thực Việt Nam</div>
+
+    <nav>
+        <a href="dang-nhap.html">Đăng nhập</a>
+        <a href="index.html">Trang chủ</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+        <a href="mien-bac.html">Miền Bắc</a>
+        <a href="mien-trung.html">Miền Trung</a>
+        <a href="mien-nam.html">Miền Nam</a>
+        <a href="quan-ly.html">Quản lý món ăn</a>
+    </nav>
+</header>
+
+<section class="intro">
+    <h2>Chi Tiết Đặc Sản</h2>
+    <p>Khám phá hương vị đặc trưng của ẩm thực Việt Nam.</p>
+</section>
+
+<!-- CHỈ HIỂN THỊ MỘT MÓN ĂN ĐƯỢC CHỌN -->
+<section class="food-detail">
+
+    <img id="food-image" src="" alt="Món ăn">
+
+    <div class="food-info">
+
+        <h2 id="food-name"></h2>
+
+        <p>
+            <strong>Vùng miền:</strong>
+            <span id="food-region"></span>
+        </p>
+
+        <h3>Giới thiệu</h3>
+        <p id="food-description"></p>
+
+        <h3>Nguyên liệu chính</h3>
+        <p id="food-ingredients"></p>
+
+        <h3>Cách chế biến</h3>
+        <p id="food-method"></p>
+
+    </div>
+
+</section>
+
+<!-- BÌNH LUẬN VÀ ĐÁNH GIÁ -->
+<section class="comment-section">
+
+    <h2>Bình luận và đánh giá</h2>
+
+    <label>Đánh giá món ăn:</label>
+
+    <div class="stars">
+        <span onclick="rateFood(1)">★</span>
+        <span onclick="rateFood(2)">★</span>
+        <span onclick="rateFood(3)">★</span>
+        <span onclick="rateFood(4)">★</span>
+        <span onclick="rateFood(5)">★</span>
+    </div>
+
+    <p id="rating-result">Bạn chưa đánh giá món ăn.</p>
+
+    <textarea id="comment-input"
+        placeholder="Nhập bình luận của bạn..."></textarea>
+
+    <button onclick="addComment()">Gửi bình luận</button>
+
+    <div id="comment-list"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 Ẩm Thực Việt Nam | Khám phá hương vị ba miền</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

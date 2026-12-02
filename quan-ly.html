@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý món ăn - Ẩm thực Việt Nam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>ẨM THỰC VIỆT NAM</h1>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+        <a href="mien-bac.html">Miền Bắc</a>
+        <a href="mien-trung.html">Miền Trung</a>
+        <a href="mien-nam.html">Miền Nam</a>
+        <a href="quan-ly.html">Quản lý món ăn</a>
+    </nav>
+</header>
+
+<main class="management">
+    <h2>QUẢN LÝ MÓN ĂN</h2>
+    <p>Thêm và quản lý các món đặc sản theo từng vùng miền.</p>
+
+    <form id="food-form">
+        <label>Tên món ăn:</label>
+        <input type="text" id="food-name" placeholder="Nhập tên món ăn" required>
+
+        <label>Vùng miền:</label>
+        <select id="food-region" required>
+            <option value="">-- Chọn vùng miền --</option>
+            <option value="Miền Bắc">Miền Bắc</option>
+            <option value="Miền Trung">Miền Trung</option>
+            <option value="Miền Nam">Miền Nam</option>
+        </select>
+
+        <label>Đường dẫn hình ảnh:</label>
+        <input type="text" id="food-image" placeholder="Ví dụ: images/pho-bo.jpg">
+
+        <label>Giới thiệu món ăn:</label>
+        <textarea id="food-description" placeholder="Nhập giới thiệu món ăn"></textarea>
+
+        <button type="submit" id="submit-btn">Thêm món ăn</button>
+    </form>
+
+    <h3>Danh sách món ăn</h3>
+    <div id="food-list"></div>
+</main>
+
+<footer>
+    <p>© 2026 - Ẩm thực Việt Nam</p>
+</footer>
+
+<script src="js/quan-ly.js"></script>
+</body>
+</html>
