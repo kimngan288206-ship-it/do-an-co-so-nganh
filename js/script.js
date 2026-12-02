@@ -79,7 +79,7 @@ const foodData = {
         image: "images/banh-xeo.jpg",
         description: "Bánh xèo là món ăn dân dã miền Nam, nổi bật với lớp vỏ vàng giòn, nhân tôm thịt và giá đỗ, thường ăn cùng rau sống.",
         ingredients: "Bột bánh xèo, nước cốt dừa, tôm, thịt heo, giá đỗ, hành lá và rau sống.",
-        method: "Pha bột với nước và gia vị. Đổ bột vào chảo nóng, thêm tôm, thịt và giá đỗ. Chiên đến khi bánh vàng giòn rồi gấp double bánh lại."
+        method: "Pha bột với nước và gia vị. Đổ bột vào chảo nóng, thêm tôm, thịt và giá đỗ. Chiên đến khi bánh vàng giòn rồi gấp đôi bánh lại."
     }
 };
 
